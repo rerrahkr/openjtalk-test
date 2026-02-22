@@ -1,0 +1,3 @@
+[submodule "lib/wasm_open_jtalk"]
+	path = lib/wasm_open_jtalk
+	url = https://github.com/rerrahkr/wasm_open_jtalk
